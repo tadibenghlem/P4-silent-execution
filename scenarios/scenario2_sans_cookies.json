@@ -1,0 +1,30 @@
+{
+  "nom": "Poste sans cookies, avec blocage répété",
+  "profil": {
+    "identifiants": [
+      {
+        "site": "intranet.exemple.test",
+        "utilisateur": "lina.fictive",
+        "mot_de_passe": "FAUX-100"
+      }
+    ],
+    "historique": [
+      "https://intranet.exemple.test/",
+      "https://intranet.exemple.test/planning"
+    ]
+  },
+  "fichiers": [
+    {
+      "id": "F01",
+      "nom": "budget.xlsx"
+    },
+    {
+      "id": "F02",
+      "nom": "cv.pdf"
+    }
+  ],
+  "tentatives_blocage": [
+    "F01",
+    "F01"
+  ]
+}

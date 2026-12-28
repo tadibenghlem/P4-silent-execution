@@ -1,0 +1,54 @@
+{
+  "nom": "Poste étudiant",
+  "profil": {
+    "identifiants": [
+      {
+        "site": "mail.exemple.test",
+        "utilisateur": "sami.fictif",
+        "mot_de_passe": "FAUX-001"
+      },
+      {
+        "site": "cours.exemple.test",
+        "utilisateur": "sami.fictif",
+        "mot_de_passe": "FAUX-002"
+      }
+    ],
+    "cookies": [
+      {
+        "site": "mail.exemple.test",
+        "nom": "session",
+        "valeur": "FICTIF-A"
+      },
+      {
+        "site": "cours.exemple.test",
+        "nom": "session",
+        "valeur": "FICTIF-B"
+      },
+      {
+        "site": "boutique.exemple.test",
+        "nom": "panier",
+        "valeur": "FICTIF-C"
+      }
+    ],
+    "historique": [
+      "https://mail.exemple.test/",
+      "https://cours.exemple.test/tp1",
+      "https://cours.exemple.test/tp2",
+      "https://boutique.exemple.test/"
+    ]
+  },
+  "fichiers": [
+    {
+      "id": "F01",
+      "nom": "rapport_stage.docx"
+    },
+    {
+      "id": "F02",
+      "nom": "notes_reseau.txt"
+    },
+    {
+      "id": "F03",
+      "nom": "photo_classe.jpg"
+    }
+  ]
+}

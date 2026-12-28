@@ -1,0 +1,14 @@
+{
+  "nom": "Vérification F01",
+  "profil": {},
+  "fichiers": [
+    {
+      "id": "F01",
+      "nom": "fichier_test.txt"
+    }
+  ],
+  "tentatives_blocage": [
+    "F01",
+    "F01"
+  ]
+}

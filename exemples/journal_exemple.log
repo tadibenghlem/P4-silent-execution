@@ -1,0 +1,12 @@
+2026-12-27T12:50:01.543 | chargement     | -            | scénario « Poste sans cookies, avec blocage répété », 2 fichier(s)
+2026-12-27T12:50:01.543 | lecture_profil | identifiants | 1 entrée(s) traitée(s)
+2026-12-27T12:50:01.543 | lecture_profil | cookies      | catégorie absente, 0 entrée
+2026-12-27T12:50:01.543 | lecture_profil | historique   | 2 entrée(s) traitée(s)
+2026-12-27T12:50:01.543 | compteurs      | -            | avant incident : 2 disponible(s), 0 bloqué(s)
+2026-12-27T12:50:01.543 | blocage        | F01          | disponible -> bloqué
+2026-12-27T12:50:01.543 | blocage        | F01          | aucun changement : déjà bloqué
+2026-12-27T12:50:01.543 | compteurs      | -            | après incident : 1 disponible(s), 1 bloqué(s)
+2026-12-27T12:50:01.543 | synthèse       | -            | 2 tentative(s), 1 changement(s) réel(s)
+2026-12-27T12:50:01.543 | restauration   | F01          | bloqué -> disponible
+2026-12-27T12:50:01.543 | restauration   | F02          | aucun changement : déjà disponible
+2026-12-27T12:50:01.543 | compteurs      | -            | après restauration : 2 disponible(s), 0 bloqué(s)
